@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+har_env/
+.venv/
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Model files (large binaries — regenerate via train.py)
+python_ml/models/*.h5
+python_ml/models/*.pkl
+website/models/*.h5
+website/models/*.pkl
+
+# Keep model metadata for reference
+!python_ml/models/model_meta.json
+
+# Data files (large — not version controlled)
+python_ml/data/*.csv
+python_ml/data/wisdm51_folder/
+website/data/*.csv
+
+# Outputs (generated during training)
+python_ml/outputs/
+website/outputs/
+
+# Node.js
+website/node_modules/
+website/dist/
+website/.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+

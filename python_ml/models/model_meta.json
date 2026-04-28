@@ -1,0 +1,37 @@
+{
+  "model_type": "Sensor_RF_LSTM",
+  "classes": [
+    "BrushingTeeth",
+    "Drinking",
+    "Eating",
+    "Exercising",
+    "Jogging",
+    "Kicking",
+    "Sitting",
+    "Sleeping",
+    "Stairs",
+    "Standing",
+    "Texting",
+    "Typing",
+    "Walking",
+    "catch",
+    "clapping",
+    "dribbling",
+    "jumping",
+    "shooting"
+  ],
+  "n_classes": 18,
+  "sensor_cols": [
+    "acc_x",
+    "acc_y",
+    "acc_z"
+  ],
+  "seq_length": 50,
+  "n_features": 3,
+  "rf_weight": 0.4,
+  "lstm_weight": 0.6,
+  "rf_accuracy": 0.0606,
+  "lstm_accuracy": 0.3736,
+  "ens_accuracy": 0.3748,
+  "is_image_model": false
+}
